@@ -32,6 +32,7 @@ A curated list of resources for keeping a journal: methods, apps, open-source to
 - [Diarium](https://diariumapp.com) - A diary for Windows, Android and Apple devices that can pull in your calendar, photos and other activity.
 - [Penzu](https://penzu.com) - An online journal you write in the browser.
 - [Obsidian daily notes](https://obsidian.md/help/plugins/daily-notes) - A note for each day in Obsidian, kept as plain Markdown files.
+- [dreaminte](https://dreaminte.com/) - A dream journal for the web, iPhone and Android. Write or say a dream when you wake up; an optional AI reading asks questions instead of making predictions. Writing is free.
 
 ## Open source
 
