@@ -37,6 +37,7 @@ A curated list of resources for keeping a journal: methods, apps, open-source to
 
 - [jrnl](https://jrnl.sh) - A journal for the command line. Entries are plain text, with optional encryption. ([source](https://github.com/jrnl-org/jrnl))
 - [Logseq](https://logseq.com) - An outliner that opens on today's journal page. ([source](https://github.com/logseq/logseq))
+- [Wordhoard](https://wordhoard.simonilincev.com) - A Mac app that opens on today's page, with a daily word goal. You can write a novel in it too. ([source](https://github.com/Destaq/wordhoard))
 
 ## Paper
 
