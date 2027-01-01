@@ -32,6 +32,7 @@ A curated list of resources for keeping a journal: methods, apps, open-source to
 - [Diarium](https://diariumapp.com) - A diary for Windows, Android and Apple devices that can pull in your calendar, photos and other activity.
 - [Penzu](https://penzu.com) - An online journal you write in the browser.
 - [Obsidian daily notes](https://obsidian.md/help/plugins/daily-notes) - A note for each day in Obsidian, kept as plain Markdown files.
+- [DailyVox](https://getdailyvox.com/?utm_source=artisanstrategies-awesome-journaling&utm_medium=listing) - A free voice journal for iPhone, iPad and Android. You talk and the phone writes the entry; transcription runs on the device, with no account.
 
 ## Open source
 
